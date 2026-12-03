@@ -1,4 +1,4 @@
-# MicroStack
+# Distribuited Commerce Apis
 
 A distributed microservices architecture built with **Node.js, Express and MongoDB**, organized around independent business services, centralized service monitoring and an API Gateway.
 
